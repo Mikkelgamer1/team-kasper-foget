@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04T05:09:20.643Z",
+ "opdateret": "2026-12-05T13:15:08.970Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Skive Trav",
@@ -47,12 +47,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 348,
-   "sejre": 46,
+   "starter": 349,
+   "sejre": 47,
    "toer": 32,
    "treer": 43,
    "procent": 13,
-   "praemier": 1179350
+   "praemier": 1189350
   },
   {
    "aar": 2025,
