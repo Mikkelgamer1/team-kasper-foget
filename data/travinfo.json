@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:21:43.759Z",
+ "opdateret": "2026-12-07T15:07:50.780Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Skive Trav",
@@ -2564,6 +2564,22 @@
    "hestId": 649374,
    "hest": "Jacobite",
    "kusk": "Kasper Foget"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 91,
+   "hestId": 656932,
+   "hest": "Murphy's Law",
+   "kusk": "Kasper Foget"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 91,
+   "hestId": 658591,
+   "hest": "Nothing Toulouse",
+   "kusk": "Mads Hviid"
   }
  ]
 }
