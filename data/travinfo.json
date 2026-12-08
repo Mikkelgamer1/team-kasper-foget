@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-07T15:07:50.780Z",
+ "opdateret": "2026-12-08T15:26:29.956Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 49,
-   "sejre": 11,
+   "starter": 50,
+   "sejre": 12,
    "toer": 6,
    "treer": 6,
-   "procent": 22,
-   "praemier": 331050
+   "procent": 24,
+   "praemier": 341050
   },
   {
    "aar": 2025,
@@ -47,12 +47,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 353,
-   "sejre": 47,
+   "starter": 358,
+   "sejre": 49,
    "toer": 34,
-   "treer": 43,
-   "procent": 13,
-   "praemier": 1199350
+   "treer": 44,
+   "procent": 14,
+   "praemier": 1224850
   },
   {
    "aar": 2025,
@@ -113,9 +113,9 @@
    "foedt": "2020-04-27",
    "far": "Great Challenger (US)",
    "mor": "Dejah Thoris (SE)",
-   "starter": 28,
-   "placeringer": "14-7-1",
-   "praemier": 232100,
+   "starter": 29,
+   "placeringer": "15-7-1",
+   "praemier": 242100,
    "rekord": "*16,9k 15,8m *13,9ak 14,4am"
   },
   {
@@ -263,6 +263,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838586-649374",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 649374,
+   "hest": "Jacobite",
+   "placering": "1",
+   "tid": "15,3a",
+   "distance": 2140,
+   "praemie": 10000
+  },
   {
    "id": "838453-656932",
    "dato": "2026-11-30",
@@ -2556,30 +2568,5 @@
    "praemie": 0
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 649374,
-   "hest": "Jacobite",
-   "kusk": "Kasper Foget"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 91,
-   "hestId": 656932,
-   "hest": "Murphy's Law",
-   "kusk": "Kasper Foget"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 91,
-   "hestId": 658591,
-   "hest": "Nothing Toulouse",
-   "kusk": "Mads Hviid"
-  }
- ]
+ "kommende": []
 }
