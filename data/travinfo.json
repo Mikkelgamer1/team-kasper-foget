@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T11:24:39.906Z",
+ "opdateret": "2026-12-24T11:24:46.033Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 50,
+   "starter": 51,
    "sejre": 12,
    "toer": 6,
    "treer": 6,
    "procent": 24,
-   "praemier": 341050
+   "praemier": 345050
   },
   {
    "aar": 2025,
@@ -47,12 +47,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 365,
+   "starter": 367,
    "sejre": 49,
    "toer": 35,
    "treer": 46,
    "procent": 13,
-   "praemier": 1243350
+   "praemier": 1247350
   },
   {
    "aar": 2025,
@@ -139,10 +139,10 @@
    "foedt": "2023-07-12",
    "far": "Lavec Kronos (IT)",
    "mor": "Grande Armee (US)",
-   "starter": 1,
+   "starter": 2,
    "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
+   "praemier": 4000,
+   "rekord": "19,1m"
   },
   {
    "id": 661294,
@@ -263,6 +263,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838754-656932",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656932,
+   "hest": "Murphy's Law",
+   "placering": "4",
+   "tid": "19,1",
+   "distance": 2000,
+   "praemie": 4000
+  },
   {
    "id": "838586-649374",
    "dato": "2026-12-07",
@@ -2569,14 +2581,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656932,
-   "hest": "Murphy's Law",
-   "kusk": "Kasper Foget"
-  },
   {
    "dato": "2026-12-29",
    "bane": "Ål",
